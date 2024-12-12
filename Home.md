@@ -1,1 +1,1 @@
-The list of new features and fixes for the product for 9.3.12.
+The list of new features and fixes for version 9.3.12.
