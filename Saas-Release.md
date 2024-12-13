@@ -21,3 +21,6 @@
 16. [Search filter in Add Connector Dropdown #279](https://github.com/bloo-team/engineering/issues/279)
 17. [Ellipsis required for long-text x-axis and y-axis labels in Widget Charts #280](https://github.com/bloo-team/engineering/issues/280)
 18. [Raw Forwarder TCP configuration on SaaS #122](https://github.com/bloo-team/crossroads/issues/122)
+
+
+## 9.3.13
