@@ -46,11 +46,13 @@
 
 
 
+------------------
+<br>
+<br>
 
-<br>
-<br>
-----------
+
 # 9.3.12
+**Features**
 | Sr.No | Feature |
 |---|---|
 | 1 | [Feature to calculate Mean Time to Acknowledge (MTTA), and Mean Time to Respond (MTTR) based on Severity levels (low, medium, high) within the DNIF console.](https://github.com/bloo-team/crossroads/issues/58) |
@@ -72,6 +74,13 @@
 | 17 | [Ellipsis required for long-text x-axis and y-axis labels in Widget Charts #280](https://github.com/bloo-team/engineering/issues/280) |
 | 18 | [Raw Forwarder TCP configuration on SaaS #122](https://github.com/bloo-team/crossroads/issues/122) |
 
+<br>
+<br>
+
+ **Fixes** 
+| Sr.No | Fixes |
+|---|---|
+| 1 | [TTD]() |
 
 
 
