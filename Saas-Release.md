@@ -82,5 +82,24 @@
 |---|---|
 | 1 | [TTD]() |
 
+<br>
+<br>
+
+-------------------------------------
+[HOME]()
+<br>
+<br>
+
+# 9.3.10
+**Features**  
+| Sr.No | Feature |  
+|---|---|  
+| 1 | DNIF AI-powered Extractor Generator - leverages Gen AI to automatically generate Extractors from provided log samples. |  
+| 2 | Extractor Validator - validates manually written or DNIF AI-generated Extractors, highlighting any errors. |  
+| 3 | The Timeline chart now shows time in the correct format on Dashboards. |  
+| 4 | Investigate log rotation issues and fixes for the same. |  
+
+
+
 
 
