@@ -100,7 +100,24 @@
 | 1 | DNIF AI-powered Extractor Generator - leverages Gen AI to automatically generate Extractors from provided log samples. |  
 | 2 | Extractor Validator - validates manually written or DNIF AI-generated Extractors, highlighting any errors. |  
 | 3 | The Timeline chart now shows time in the correct format on Dashboards. |  
-| 4 | Investigate log rotation issues and fixes for the same. |  
+| 4 | Investigate log rotation issues and fixes for the same. |
+<br>
+<br>
+
+-------------------------------------
+<br>
+<br>
+
+
+
+[HOME](https://github.com/christy-dnif/9.3.12/wiki/DNIF-HYPERCLOUD-RELEASES) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Previous](https://github.com/christy-dnif/9.3.12/wiki/9.3.10.1)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next]()
+# 9.3.10.1
+
+**Features** 
+| Sr.No | Feature |
+|---|---|
+| 1 | The Extractor Validator will not expect log samples in the following cases:Modifying Existing Custom Extractors (that are Enabled and Published) with the intent to add new fields and streams. Cloning Native Extractors with the intent to add new fields and streams. Enabling a Native Extractor|
+| 2 | The Extractor Validator will expect log samples in the following cases:Adding a New Extractor ,Addition/Modification of First matches/Master Filters of existing Extractors (expects Log samples only for the new First Matches/Master Filters added or modified) Enabling an existing Disabled Custom Extractor which was previously in the Draft stage. |
 
 
 
