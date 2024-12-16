@@ -132,6 +132,37 @@
 
 [HOME](https://github.com/christy-dnif/9.3.12/wiki/DNIF-HYPERCLOUD-RELEASES) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Previous](https://github.com/christy-dnif/9.3.12/wiki/Saas-Release#9310)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next]()
 
+-------------------------------------
+<br>
+<br>
+
+
+
+
+# 9.3.10.2
+**Feature**
+| **Sr.No** | **Feature** |
+|---|---|
+| 1 | The DQL query validator provides more precise error messages to help identify query syntax issues. |
+| 2 | Column missing issue handling for DQL/EDQL/SQL. |
+| 3 | Logging of query metrics for different query/correlation/report queue. |
+| 4 | Workbook pre-save checks and DQL/SQL/EDQL syntax validations. |
+| 5 | "Something went wrong" error message handling at the product level. |
+| 6 | Tooltips have been added to the MITRE dashboard to enhance user guidance and clarity. |
+| 7 | Users can search on the MITRE dashboard by technique names and workbook names for quicker access to relevant information. |
+| 8 | MITRE Dashboard - The tactics, techniques, and sub-techniques have been updated to align with the latest MITRE ATT&CK framework. |
+| 9 | Content - Dashboard and Workbook update provided by DARC Team on June 7th. |
+| 10 | Content - Native Workbooks updated by the DARC team to ensure syntax correctness. |
+| 11 | Fixed connector validation framework to allow spawning of connectors on the basis of unique Port and Protocol. |
+| 12 | Fixed EDQL query validator to support on-the-fly substitution of fields from the above data stack. |
+| 13 | Graph API connector added support for Microsoft login events. |
+| 14 | Fixed Snowflake connector. |
+| 15 | Unable to save standalone signal blocks in workbooks. |
+| 16 | Added conversion in the export directive to convert CNAMTime fields from epoch to human-readable Date-Time format. |
+| 17 | Added fixes for ATT&CK/MITRE filters. |
+
+[HOME](https://github.com/christy-dnif/9.3.12/wiki/DNIF-HYPERCLOUD-RELEASES) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Previous](https://github.com/christy-dnif/9.3.12/wiki/Saas-Release#93101)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next]()
+
 
 
 
