@@ -1,0 +1,9 @@
+| Sr.No | Release No | Release Date |
+| --- | --- | --- |
+| 1 | [9.3.12]() | 23rd December 2024 |
+| 2 | [9.3.11]() | 3rd December 2024 |
+| 3 | [9.3.10.4]() | 26th October 2024 |
+| 4 | [9.3.10.3]() | 16th October 2024 |
+| 5 | [9.3.10.2]() | 4th September 2024 - 5th September 2024 |
+| 6 | [9.3.10.1]() | 27th August 2024 |
+| 7 | [9.3.10]() | 30th July 2024 |
