@@ -1,6 +1,6 @@
 | Sr.No | Release No | Release Date |
 | --- | --- | --- |
-| 1 | [9.3.12](https://github.com/christy-dnif/9.3.12/wiki/DNIF HYPERCLOUD RELEASES#9312) | 23rd December 2024 |
+| 1 | [9.3.12](https://github.com/christy-dnif/9.3.12/wiki/DNIF-HYPERCLOUD-RELEASES#9312) | 23rd December 2024 |
 | 2 | [9.3.11](https://github.com/christy-dnif/9.3.12/wiki/DNIF HYPERCLOUD RELEASES#9311) | 3rd December 2024 |
 | 3 | [9.3.10.4](https://github.com/christy-dnif/9.3.12/wiki/DNIF HYPERCLOUD RELEASES#93104) | 26th October 2024 |
 | 4 | [9.3.10.3](https://github.com/christy-dnif/9.3.12/wiki/DNIF HYPERCLOUD RELEASES#93103) | 16th October 2024 |
